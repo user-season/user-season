@@ -5,7 +5,6 @@
 **Building production-grade LLM systems, RAG pipelines, and scalable ML infrastructure.**
 
 [![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-user--season-FFD21E?style=flat-square)](https://huggingface.co/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail)](mailto:you@example.com)
 
 </div>
 
