@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Season — AI Engineer
+# Hi, I'm Season
 
 **Building production-grade LLM systems, RAG pipelines, and scalable ML infrastructure.**
 
